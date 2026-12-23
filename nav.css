@@ -1,0 +1,13 @@
+/* Common navigation bar for all 17 pages */
+header.site, body.new-page header.site { display:flex; flex-direction:column; align-items:center; gap:8px; padding:12px 3%; height:auto; background:#263A2E; position:static; }
+header.site .logo { font:26px Georgia; color:#FFF7E9; }
+header.site .logo span { color:#D6A45D; }
+header.site nav, body.new-page header.site nav { display:flex; flex-wrap:wrap; justify-content:center; gap:6px 16px; position:static; width:auto; background:none; padding:0; }
+header.site nav a, body.new-page header.site nav a { color:#FFF7E9; text-decoration:none; font-size:13px; margin:0; padding:4px 0; }
+header.site nav a:hover, header.site nav a.active, body.new-page header.site nav a.active { color:#D6A45D; }
+header.site .toggle { display:none; background:none; border:0; color:#FFF7E9; font-size:26px; cursor:pointer; }
+@media (max-width:768px) {
+  header.site .toggle { display:block; }
+  header.site nav, body.new-page header.site nav { display:none; }
+  header.site nav.open, body.new-page header.site nav.open { display:flex; flex-direction:column; align-items:center; }
+}
